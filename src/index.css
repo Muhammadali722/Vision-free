@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+body {
+    overflow: hidden;
+    overflow-x: hidden;
+    font-family: "Plus JAkarta Sans", sans-serif;
+}
+
+.Logo1 {
+    background-image: url(../src/assets/images/Logo1-img.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.Logo2 {
+    background-image: url(../src/assets/images/Logo2-img.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.containers{
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.BigFamily{
+    background-image: url(./assets/images/dashboard-bg.png);
+}
+.NavBarNeed {
+    background-image: url(./assets/images/NavBar-bg.png);
+    background-repeat: no-repeat;
+}
