@@ -50,7 +50,6 @@ import React, { useState } from "react";
 import { AuthorBg } from "../assets/images";
 import { Checked, More, XdCompany, CreateImg } from "../assets/icons";
 
-// A simple modal wrapper for adding new projects
 const ModalWrapper = ({ onClose, onAdd }) => {
   const [company, setCompany] = useState("");
   const [budget, setBudget] = useState("");

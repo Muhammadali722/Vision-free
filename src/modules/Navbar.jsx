@@ -1,24 +1,4 @@
-// import React from "react";
-// import { NavLink } from "react-router-dom";
 
-// const Navbar = () => {
-//   return (
-//     <div className="w-[25%] h-[100vh] overflow-y-auto bg-blue-950  ">
-//       <div className="containers !items-center !justify-center m-auto mt-[10px] ml-[10px] mr-[10px] bg-[#060B26F0] rounded-[20px] ">
-//         <a className="border-b-1 border-[#E0E1E228] pl-20 pb-[28px] gap-10 text-white items-center text-center" href="#">
-//           VISION UI FREE
-//         </a>
-//         <div className="">
-//           <nav>
-//             <ul>
-//             </ul>
-//           </nav>
-//         </div>
-//       </div>
-//     </div>
-//   );
-// };
-// export default Navbar;
 
 import React from 'react';
 import NavItems from '../Components/Navbar';
